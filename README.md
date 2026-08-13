@@ -115,6 +115,12 @@ anything in a resumed session.
 └── LICENSE         # MIT
 ```
 
+## Install via your agent
+
+Already have an agent running (Hermes, Claude Code, Cursor, Codex)? Copy this prompt into a session:
+
+> Install the project-kickoff skill from https://github.com/tommulkins/hermes-skill-project-kickoff following the README install instructions (use `--category software-development`), then confirm it is listed in installed skills.
+
 ## License
 
 MIT — © 2026 Tom Mulkins
